@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# Node
+node_modules/
+.next/
+out/
+
+# Data and artifacts
+backend/artifacts/
+backend/jobs/
+backend/uploads/
+euron_lora_instruction_dataset_50k.jsonl
+prepared_dataset.jsonl
+*.jsonl
+
+# Env
+.env
+.env.local
