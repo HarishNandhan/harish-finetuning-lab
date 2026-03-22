@@ -10,6 +10,10 @@ Local full-stack LoRA and QLoRA fine-tuning lab with a web UI, job tracking, art
 - Save artifacts locally (adapters, checkpoints, tokenizer)
 - Run chat inference on completed fine-tuned jobs
 
+### Dashboard Overview
+
+![Dashboard](assets/dashboard.png)
+
 ## Tech Stack
 
 - Backend: FastAPI, Transformers, PEFT, Datasets, PyTorch
@@ -162,6 +166,8 @@ Each training sample is written as:
 6. Click Start Fine-Tuning Job
 7. Monitor Training Jobs section for completion and artifacts
 
+![Training Interface](assets/training.png)
+
 ## How to Chat with Fine-Tuned Model
 
 1. Wait for a training job with status completed
@@ -170,6 +176,8 @@ Each training sample is written as:
 4. Enter prompt and click Run Chat Inference
 
 The first request can be slower due to model loading; later requests are faster because models are cached in memory.
+
+![Chat Inference](assets/chat.png)
 
 ## API Endpoints
 
